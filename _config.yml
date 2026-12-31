@@ -1,0 +1,8 @@
+title: "Home Business Web Guide Knowledge Base"
+description: "Your guide to trusted home service professionals"
+url: "https://homebusinesswebguide.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
